@@ -1,3 +1,5 @@
+## Équipe de développement
+
 - <img src="https://avatars0.githubusercontent.com/u/48184545?s=460&v=4" alt="alt text" width="20" height="20"> [pierrebarbin](https://github.com/pierrebarbin)
 - <img src="https://avatars0.githubusercontent.com/u/41105539?s=460&v=4" alt="alt text" width="20" height="20"> [KerianMM](https://github.com/KerianMM)
 - <img src="https://avatars0.githubusercontent.com/u/18738120?s=460&v=4" alt="alt text" width="20" height="20"> [Pierrick Delamotte](https://github.com/darklee36)
