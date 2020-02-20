@@ -26,4 +26,4 @@ Les playlist sont classés par thème:
 - Disco
 ...
 
-<img src"https://image.noelshack.com/fichiers/2020/08/4/1582208103-create-process.png" alt="alt" />
+<img src"https://image.noelshack.com/fichiers/2020/08/4/1582208103-create-process.png" alt="alt2" />
