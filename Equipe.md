@@ -1,1 +1,10 @@
-Equipe
+[pierrebarbin](https://github.com/pierrebarbin)
+[KerianMM](https://github.com/KerianMM)
+[Pierrick Delamotte](https://github.com/darklee36)
+[GANOV13](https://github.com/ganov)
+[JulleRoch](https://github.com/JulleRoch)
+[Benjamin-Clement](https://github.com/Benjamin-Clement)
+[NHerve](https://github.com/NHerve)
+[alexriffaud](https://github.com/alexriffaud)
+[jbchanut](https://github.com/jbchanut)
+[Ezazhel](https://github.com/Ezazhel)
