@@ -5,7 +5,25 @@ Le projet MusicASS est réalisé dans le cadre du module ReactJS combinant les �
 <img src="https://image.noelshack.com/fichiers/2020/08/4/1582194987-use-case.png" alt="alt"/>
 
 ## Liste des fonctionnalités
-TODO ARI -> listing
+- Se connecter
+- Se déconnecter
+- S'inscrire
+- Voir les joueurs en ligne
+- Voir le chat
+- Envoyer un message
+- Recevoir les messages
+- Voir son profil utilisateur
+- Modifier son profil
+- Voir le profil d'un autre joueur
+- Voir les badges d'un joueur
+- Voir le classement général
+- Voir le classement d'une playlist
+- Créer un playlist
+- Modifier une playlist
+- Sélectionner une playlist parmi une liste
+- Lancer un blind test en solo
+- Terminer un blind test
+
 
 # Inspiration
 
