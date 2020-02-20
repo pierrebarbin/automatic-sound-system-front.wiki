@@ -1,6 +1,9 @@
 # Processus du jeu
 
 Le blind test se déroule selon un ordre précis d'action réalisé par l'utilisateur. Le système ne fait que répondre au joueur par rapport à la réponse apportée par celui-ci. 
+
+Le système gère la partie de façon automatique afin que le joueur puisse profiter de l'expérience. Le temps d'écoute est limité dans le temps pour rythmer le jeu et éviter qu'une partie s'éternise.
+
 Suite à la réunion de l'équipe de développement du gameplay, le temps d'une partie peut être variable selon la performance de l'utilisateur.
 
 Timers:
