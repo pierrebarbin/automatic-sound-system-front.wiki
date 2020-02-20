@@ -11,3 +11,5 @@
 - <img src="https://avatars2.githubusercontent.com/u/51237995?s=460&v=4" alt="alt text" width="20" height="20"> [jbchanut](https://github.com/jbchanut)
 - <img src="https://avatars0.githubusercontent.com/u/25590074?s=460&v=4" alt="alt text" width="20" height="20"> [Ezazhel](https://github.com/Ezazhel)
 - <img src="https://avatars1.githubusercontent.com/u/23333542?s=460&v=4" alt="alt text" width="20" height="20"> [nicovernot](https://github.com/nicovernot)
+- <img src="https://avatars3.githubusercontent.com/u/45450136?s=460&v=4" alt="alt text" width="20" height="20"> [muchiny](https://github.com/muchiny)
+
