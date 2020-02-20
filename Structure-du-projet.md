@@ -6,4 +6,4 @@
     - css
     - routing  <-- La configuration du router
     - translations  <-- Les traductions du projet
-  - specs  <-- Les spécifications du projet
+ - specs  <-- Les spécifications du projet
