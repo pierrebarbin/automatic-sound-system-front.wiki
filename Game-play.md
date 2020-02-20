@@ -1,1 +1,13 @@
-Game play
+#Processus du jeu
+
+Le blind test se déroule selon un ordre précis d'action réalisé par l'utilisateur. Le système ne fait que répondre au joueur par rapport à la réponse apportée par celui-ci. 
+Suite à la réunion de l'équipe de développement du gameplay, le temps d'une partie peut être variable selon la performance de l'utilisateur.
+
+Timers:
+- Début de la partie: 5 secondes
+- Temps d'écoute: 20 secondes
+- Temps entre chaque musique: 5 secondes
+
+Le temps d'écoute peut être arrêté si l'utilisateur rentre une bonne réponse. Alors le temps d'attente entre chaque musique démarre.
+
+<img src="https://image.noelshack.com/fichiers/2020/08/4/1582204934-process.png" alt="alt" />
