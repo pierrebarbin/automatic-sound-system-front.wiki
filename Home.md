@@ -3,3 +3,6 @@ Le projet MusicASS est réalisé dans le cadre du module ReactJS combinant les �
 
 # Fonctionnalités
 <img src="https://image.noelshack.com/fichiers/2020/08/4/1582194987-use-case.png" alt="alt"/>
+
+## Liste des fonctionnalités
+TODO ARI -> listing
