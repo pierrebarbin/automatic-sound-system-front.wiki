@@ -30,3 +30,8 @@ Les playlist sont classés par thème:
 <p align="center">
 <img src="https://image.noelshack.com/fichiers/2020/08/4/1582208103-create-process.png" alt="alt2" />
 </p>
+
+# Edition d'une playlist
+<p align="center">
+<img src="https://image.noelshack.com/fichiers/2020/08/4/1582209116-edit-process.png" alt="alt3" />
+</p>
