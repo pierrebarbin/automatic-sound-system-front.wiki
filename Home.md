@@ -6,3 +6,7 @@ Le projet MusicASS est réalisé dans le cadre du module ReactJS combinant les �
 
 ## Liste des fonctionnalités
 TODO ARI -> listing
+
+# Inspiration
+
+https://openclassrooms.com/forum/sujet/mini-jeu-blind-test
